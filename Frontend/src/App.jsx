@@ -1,12 +1,15 @@
 import React from 'react'
+import { RouterProvider } from 'react-router-dom'
+import { router } from './app.routes' 
+import{ AuthProvider } from './features/auth/auth.context' 
 
 
 function App() {
  
   return (
-  <div className="App">
-    <h1>Welcome to the Frontend!</h1>
-  </div>
+ <AuthProvider>
+ <RouterProvider router={router} />
+ </AuthProvider>
   )
 }
 
