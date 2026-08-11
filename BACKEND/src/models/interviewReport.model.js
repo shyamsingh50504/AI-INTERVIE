@@ -240,6 +240,11 @@ const interviewReportSchema = new mongoose.Schema(
     skillGaps: [skillGapSchema],
 
     preparationPlan: [preparationPlanSchema],
+    user: {
+      type: mongoose.Schema.Types.ObjectId,
+      ref: "User",
+
+    },
   },
   {
     timestamps: true,
