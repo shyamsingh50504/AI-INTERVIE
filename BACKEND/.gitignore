@@ -4,4 +4,4 @@ node_modules/
 # environment variables (IMPORTANT)
 .env
 
-.vscode/*
+.vscode
